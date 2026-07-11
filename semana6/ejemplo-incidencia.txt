@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 180
+ETag: W/"b4-JmODSXvVeHdeYUDuOIkgBai2wJk"
+Date: Fri, 10 Jul 2026 23:59:57 GMT
+Connection: close
+
+{
+  "mensaje": "Incidencia registrada",
+  "tipo": "Recoleccion Basura",
+  "descripcion": "La comunidad reporta que en el sector del parque principal no se ha recogido la basura hace 5 dias ."
+}
